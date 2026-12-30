@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+	<m_MaleModel></m_MaleModel>
+	<m_FemaleModel></m_FemaleModel>
+	<m_GUID>cf83c9a3-db8c-4ec5-a3d6-c32c11298a6c</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<m_HatCategory></m_HatCategory>
+	<m_BaseTextures>clothes\ReinforcedLatex_Hood</m_BaseTextures>
+</clothingItem>

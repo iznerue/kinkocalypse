@@ -1,0 +1,27 @@
+module Kinkocalypse
+{
+	item RestrictionsMasterKey
+	{
+		ItemType = base:key,
+	    DisplayCategory = Security,
+		DisplayName	= Master Key,
+		Weight = 0.05,		
+		MetalValue = 5,
+		Icon = Key1,		
+		WorldStaticModel = Key,
+		Tags = base:hasmetal;kinkocalypse:kinkkey;kinkocalypse:kinkkeymaster,
+	}
+	
+	item RestrictionsKey
+	{
+		ItemType = base:key,
+	    DisplayCategory = Security,
+		DisplayName	= Restriction Key,
+		Weight = 0.05,		
+		MetalValue = 5,
+		Icon = Key1,		
+		WorldStaticModel = Key,
+		Tags = base:hasmetal;kinkocalypse:kinkkey,
+		OnCreate = Kinkocalypse.InitializeRestrictionKey,
+	}
+}

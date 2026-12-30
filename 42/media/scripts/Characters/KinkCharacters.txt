@@ -1,0 +1,71 @@
+module Kinkocalypse
+{
+    character_trait_definition kinkocalypse:sexaddict
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:sexaddict,
+        Cost = -4,
+        UIName = UI_trait_Kinkocalypse_SexAddict,
+        UIDescription = UI_trait_Kinkocalypse_SexAddictDesc,
+    }
+
+    character_trait_definition kinkocalypse:nymphomaniac
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:nymphomaniac,
+        Cost = -6,
+        UIName = UI_trait_Kinkocalypse_Nymphomaniac,
+        UIDescription = UI_trait_Kinkocalypse_NymphomaniacDesc,
+    }
+
+    character_trait_definition kinkocalypse:lewd
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:lewd,
+        Cost = -2,
+        UIName = UI_trait_Kinkocalypse_Lewd,
+        UIDescription = UI_trait_Kinkocalypse_LewdDesc,
+    }
+
+    character_trait_definition kinkocalypse:submissive
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:submissive,
+        Cost = -4,
+        UIName = UI_trait_Kinkocalypse_Submissive,
+        UIDescription = UI_trait_Kinkocalypse_SubmissiveDesc,
+    }
+
+    character_trait_definition kinkocalypse:masochist
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:masochist,
+        Cost = -2,
+        UIName = UI_trait_Kinkocalypse_Masochist,
+        UIDescription = UI_trait_Kinkocalypse_MasochistDesc,
+    }
+
+    character_trait_definition kinkocalypse:wimp
+    {
+        IsProfessionTrait = false,
+        DisabledInMultiplayer = false,
+        CharacterTrait = kinkocalypse:wimp,
+        Cost = -2,
+        UIName = UI_trait_Kinkocalypse_Wimp,
+        UIDescription = UI_trait_Kinkocalypse_WimpDesc,
+    }
+
+    character_profession_definition kinkocalypse:sexslave
+    {
+        CharacterProfession = kinkocalypse:sexslave,
+        Cost = 8,
+        UIName = UI_prof_Kinkocalypse_SexSlave,
+        UIDescription = UI_profdesc_Kinkocalypse_SexSlave,
+        IconPathName = profession_unemployed2,
+    }
+}

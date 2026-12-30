@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<fileGuidTable>
+	<files>
+		<path>media/clothing/clothingItems/Collar_Steel.xml</path>
+		<guid>edcc7566-8189-4aa2-b79d-24d8816a7247</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Cuffs_Wrists_Steel.xml</path>
+		<guid>8e4f10a1-e79e-4c15-b76f-d99d732b1d1c</guid>
+	</files>
+
+	<files>
+		<path>media/clothing/clothingItems/Cuffs_WristsAndElbows_Steel.xml</path>
+		<guid>79fbec00-2b70-454c-a930-d6717ba19fce</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Cuffs_Ankles_Steel.xml</path>
+		<guid>662006a9-d332-411f-92fc-e19f735ae72a</guid>
+	</files>
+
+	<files>
+		<path>media/clothing/clothingItems/Corset_Steel.xml</path>
+		<guid>a02324d9-0c58-4aa0-b00c-15daa0a3adc4</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Blindfold_Steel.xml</path>
+		<guid>a93f3537-450d-4850-b4fe-2962b5e389d6</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Gag_Panel_Steel.xml</path>
+		<guid>ba44623a-66c9-4210-a054-8e8a990ba613</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Gag_Panel_Plug_Steel.xml</path>
+		<guid>3e90871f-1257-4260-bb49-2f6691f46edf</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/ChastityBelt_Female_Steel.xml</path>
+		<guid>1545a476-8e72-41d9-8b31-637fd197aba2</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/ChastityBelt_ThighsChains_Female_Steel.xml</path>
+		<guid>3de7a2b1-fb35-43b1-8486-7876b1d5ff4e</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/ChastityBra_Steel.xml</path>
+		<guid>420ac124-0b30-4703-9e46-5353b0d26e27</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/SlaveAnklets_Steel.xml</path>
+		<guid>3fc30564-b8a5-4875-8ebe-6348f8b69abb</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Bodysuit.xml</path>
+		<guid>2ddf805b-1337-4736-a183-656b1aaa6a37</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Corset.xml</path>
+		<guid>0e7007f1-ee75-4990-93fa-7aee7fa551a0</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Gloves.xml</path>
+		<guid>b2c27a64-771b-42ed-a2ea-4a3b18055341</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Boots.xml</path>
+		<guid>0c0462f6-3af4-4637-8375-6b9e5c3a1c71</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Hood.xml</path>
+		<guid>80faeb07-e42f-4b3f-a0b3-43aeb9737005</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Reinforced_Latex_Hood_Blinded.xml</path>
+		<guid>450c4639-0505-41be-a628-3855cb1be13a</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/KinkNoTextureClothingItm.xml</path>
+		<guid>0facfb41-21a5-4a3c-ae60-17a74c1486ad</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Steel_Ball_Handcuffs.xml</path>
+		<guid>0015b022-3795-4f8b-b560-c531ffb66e87</guid>
+	</files>
+	
+	<files>
+		<path>media/clothing/clothingItems/Gag.xml</path>
+		<guid>3cbbcee3-7572-4a59-b6e7-0427e225ed20</guid>
+	</files>
+	
+	
+</fileGuidTable>
